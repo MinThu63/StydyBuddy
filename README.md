@@ -341,6 +341,29 @@ The production build outputs to `dist/` and can be deployed to any static hostin
 > - Analytics dashboard with charts
 > - Flashcard review mode
 > - Dark mode view
+> - <img width="2559" height="1488" alt="image" src="https://github.com/user-attachments/assets/ffdfc97b-4fbc-4410-93b1-a424970a3e43" />
+
+> - <img width="2552" height="1475" alt="image" src="https://github.com/user-attachments/assets/904b4736-b208-4332-a550-a829f88abfe1" />
+
+> - <img width="2559" height="1473" alt="image" src="https://github.com/user-attachments/assets/f4c5fb29-ee41-42f1-b446-78232145a908" />
+
+> - <img width="2559" height="1442" alt="image" src="https://github.com/user-attachments/assets/a65e7b54-165d-45a4-b3be-1036400c0e01" />
+
+> - <img width="2559" height="1478" alt="image" src="https://github.com/user-attachments/assets/0f74fd9f-d034-4b8f-8045-3827ef618754" />
+
+> - <img width="2559" height="1499" alt="image" src="https://github.com/user-attachments/assets/1069e13a-ae11-485d-9ff1-58e02f5d5e8b" />
+
+> - <img width="2559" height="1466" alt="image" src="https://github.com/user-attachments/assets/a26b407a-8ece-4c60-a5b8-12848702d895" />
+
+> - <img width="2559" height="1470" alt="image" src="https://github.com/user-attachments/assets/5565bd39-d7c0-4179-a7fc-0fe6f78ec3e1" />
+
+> - <img width="2559" height="1473" alt="image" src="https://github.com/user-attachments/assets/e266b463-9ac0-4301-92bc-7960ae8a33da" />
+
+> - <img width="2559" height="1410" alt="image" src="https://github.com/user-attachments/assets/35313a48-768d-41fd-b2bc-24e621484acd" />
+
+> - <img width="2559" height="1475" alt="image" src="https://github.com/user-attachments/assets/52fdfa71-4350-4feb-a8a4-bef3e13f4152" />
+
+
 
 ---
 
