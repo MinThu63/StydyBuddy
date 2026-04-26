@@ -334,13 +334,7 @@ The production build outputs to `dist/` and can be deployed to any static hostin
 
 ## Screenshots
 
-> Add screenshots here after deploying. Recommended sections:
-> - Video + Notes (side-by-side layout)
-> - Article Key Points extraction
-> - Pomodoro timer with progress ring
-> - Analytics dashboard with charts
-> - Flashcard review mode
-> - Dark mode view
+
 > - <img width="2559" height="1488" alt="image" src="https://github.com/user-attachments/assets/ffdfc97b-4fbc-4410-93b1-a424970a3e43" />
 
 > - <img width="2552" height="1475" alt="image" src="https://github.com/user-attachments/assets/904b4736-b208-4332-a550-a829f88abfe1" />
