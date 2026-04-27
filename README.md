@@ -333,6 +333,7 @@ The production build outputs to `dist/` and can be deployed to any static hostin
 ---
 
 ## Screenshots
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/22e6234b-4abe-461a-bfa5-76ebff2a7f4a" />
 
 
 > - <img width="2559" height="1488" alt="image" src="https://github.com/user-attachments/assets/ffdfc97b-4fbc-4410-93b1-a424970a3e43" />
